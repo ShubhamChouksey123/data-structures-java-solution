@@ -25,10 +25,10 @@ This topic is split into focused sections:
 
 | # | Sub-Topic | Focus | Solved | Last Revision |
 |---|-----------|-------|--------|---------------|
-| 1 | [Topological Sort](topological-sort.md) | Kahn's BFS on in-degrees (DAG) | 5/5 ✅ |  |
+| 1 | [Topological Sort](topological-sort.md) | Kahn's BFS on in-degrees (DAG) | 5/5 ✅ | 29-11-2026 |
 | 2 | [Union Find](union-find.md) | path compression + union by rank | 8/8 ✅ | 28-11-2026 |
-| 3 | [Shortest Path](shortest-path.md) | Dijkstra · Bellman-Ford · Floyd-Warshall | 5/5 ✅ |  |
-| 4 | [Minimum Spanning Tree](minimum-spanning-tree.md) | Kruskal's (sort edges + DSU) · Prim's | 1/1 ✅ |  |
+| 3 | [Shortest Path](shortest-path.md) | Dijkstra · Bellman-Ford · Floyd-Warshall | 5/5 ✅ | 28-11-2026 |
+| 4 | [Minimum Spanning Tree](minimum-spanning-tree.md) | Kruskal's (sort edges + DSU) · Prim's | 1/1 ✅ | 29-11-2026 |
 | 5 | [Tarjan's Algorithm](tarjan.md) | bridges via `low[v] > disc[u]` | 1/1 ✅ |  |
 | 6 | [Hierholzer's Algorithm](hierholzer.md) | Eulerian path, post-order DFS | 2/2 ✅ |  |
 
