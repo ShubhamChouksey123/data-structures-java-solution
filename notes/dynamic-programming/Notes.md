@@ -20,6 +20,24 @@ This topic is split into focused sections by recurrence shape:
 
 ---
 
+## Sub-Topics & Revision Tracker
+
+> 42 problems across 7 sub-topics — too many for one day. Revise **one sub-topic per session**; log the date (DD-MM-YYYY) and revise the row with the **oldest / empty** date next.
+
+| # | Sub-Topic | Focus | Solved | Last Revision |
+|---|-----------|-------|--------|---------------|
+| 1 | [Take / Not Take (0/1 Knapsack)](0-1-knapsack.md) | pick/skip once, capacity loop in **reverse** | 6/6 ✅ | 02-12-2026 |
+| 2 | [Infinite Supply (Unbounded Knapsack)](unbounded-knapsack.md) | items reusable, capacity loop **forward** | 4/4 ✅ | 02-12-2026 |
+| 3 | [Longest Increasing Subsequence](longest-increasing-subsequence.md) | `dp[i]` = best ending at `i` | 5/5 ✅ |  |
+| 4 | [DP on Grids](dp-on-grids.md) | `dp[i][j]` from top + left | 8/8 ✅ |  |
+| 5 | [DP on Strings](dp-on-strings.md) | LCS / edit distance / palindromes | 10/10 ✅ |  |
+| 6 | [DP on Stocks](dp-on-stocks.md) | state machine: day × transactions × holding | 5/5 ✅ |  |
+| 7 | [Partition DP (MCM)](partition-dp.md) | try every split point `k` in `[i..j]` | 4/4 ✅ |  |
+
+**Total: 42/42 (100%) ✅** · append dates comma-separated after each revision.
+
+---
+
 ## Quick Reference
 
 ### When to Use Each Pattern
