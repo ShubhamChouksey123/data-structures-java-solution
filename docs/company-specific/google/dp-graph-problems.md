@@ -14,7 +14,7 @@ Track your overall progress: `44/110 problems completed` (40.0%)
 
 | Topic | Progress | Revised |
 |-------|----------|---------|
-| Dynamic Programming | `24/55` (43.6%) | `1/55` (1.8%) |
+| Dynamic Programming | `24/55` (43.6%) | `13/55` (23.6%) |
 | Graph | `20/55` (36.4%) | `20/55` (36.4%) |
 
 - 🔥 **Frequency** = how often the problem appeared in Google interviews (higher = higher priority)
@@ -29,17 +29,17 @@ Track your overall progress: `44/110 problems completed` (40.0%)
 
 | # | Problem | Difficulty | 🔥 Freq | Solved | 💎 Premium | Revised |
 |---|---------|------------|---------|--------|---------|---------|
-| 1 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock) | Easy | 71.7 | ✅ |  |  |
-| 2 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs) | Easy | 63.5 | ✅ |  |  |
-| 3 | [Split Array Largest Sum](https://leetcode.com/problems/split-array-largest-sum) ⭐ **IMPORTANT** ⭐ | Hard | 57.6 | ✅ |  |  |
-| 4 | [House Robber](https://leetcode.com/problems/house-robber) | Medium | 57.2 | ✅ |  |  |
-| 5 | [Jump Game](https://leetcode.com/problems/jump-game) | Medium | 57.1 | ✅ |  |  |
-| 6 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle) | Easy | 57.1 | ✅ |  |  |
-| 7 | [Minimum Number of Increments on Subarrays to Form a Target Array](https://leetcode.com/problems/minimum-number-of-increments-on-subarrays-to-form-a-target-array) ⭐ **IMPORTANT** ⭐ | Hard | 56.5 | ✅ |  |  |
+| 1 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock) | Easy | 71.7 | ✅ |  | ✅ |
+| 2 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs) | Easy | 63.5 | ✅ |  | ✅ |
+| 3 | [Split Array Largest Sum](https://leetcode.com/problems/split-array-largest-sum) ⭐ **IMPORTANT** ⭐ | Hard | 57.6 | ✅ |  | ✅ |
+| 4 | [House Robber](https://leetcode.com/problems/house-robber) | Medium | 57.2 | ✅ |  | ✅ |
+| 5 | [Jump Game](https://leetcode.com/problems/jump-game) | Medium | 57.1 | ✅ |  | ✅ |
+| 6 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle) | Easy | 57.1 | ✅ |  | ✅ |
+| 7 | [Minimum Number of Increments on Subarrays to Form a Target Array](https://leetcode.com/problems/minimum-number-of-increments-on-subarrays-to-form-a-target-array) ⭐ **IMPORTANT** ⭐ | Hard | 56.5 | ✅ |  | ✅ |
 | 8 | [Russian Doll Envelopes](https://leetcode.com/problems/russian-doll-envelopes) ⭐ **IMPORTANT** ⭐ | Hard | 52.7 | ✅ |  |  |
-| 9 | [Maximal Rectangle](https://leetcode.com/problems/maximal-rectangle) | Hard | 51.1 | ✅ |  |  |
-| 10 | [Unique Paths](https://leetcode.com/problems/unique-paths) | Medium | 49.3 | ✅ |  |  |
-| 11 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number) | Easy | 47.0 | ✅ |  |  |
+| 9 | [Maximal Rectangle](https://leetcode.com/problems/maximal-rectangle) | Hard | 51.1 | ✅ |  | ✅ |
+| 10 | [Unique Paths](https://leetcode.com/problems/unique-paths) | Medium | 49.3 | ✅ |  | ✅ |
+| 11 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number) | Easy | 47.0 | ✅ |  | ✅ |
 | 12 | [Sum of Subarray Minimums](https://leetcode.com/problems/sum-of-subarray-minimums) | Medium | 45.9 | ✅ |  |  |
 | 13 | [Word Break](https://leetcode.com/problems/word-break) | Medium | 44.6 | ✅ |  |  |
 | 14 | [Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses) ⭐ **IMPORTANT** ⭐ | Hard | 40.6 | ✅ |  |  |
@@ -54,8 +54,8 @@ Track your overall progress: `44/110 problems completed` (40.0%)
 | 23 | [Partition Array Into Two Arrays to Minimize Sum Difference](https://leetcode.com/problems/partition-array-into-two-arrays-to-minimize-sum-difference) | Hard | 34.2 | [ ] |  |  |
 | 24 | [Minimum Time to Finish the Race](https://leetcode.com/problems/minimum-time-to-finish-the-race) | Hard | 34.2 | [ ] |  |  |
 | 25 | [Combination Sum IV](https://leetcode.com/problems/combination-sum-iv) | Medium | 33.7 | ✅ |  |  |
-| 26 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs) | Easy | 33.7 | ✅ |  |  |
-| 27 | [Soup Servings](https://leetcode.com/problems/soup-servings) | Medium | 32.4 | ✅ |  |  |
+| 26 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs) | Easy | 33.7 | ✅ |  | ✅ <br/>|
+| 27 | [Soup Servings](https://leetcode.com/problems/soup-servings) | Medium | 32.4 | ✅ |  | ✅ |
 | 28 | [Champagne Tower](https://leetcode.com/problems/champagne-tower) | Medium | 31.8 | [ ] |  |  |
 | 29 | [Sum of Distances in Tree](https://leetcode.com/problems/sum-of-distances-in-tree) ⭐ **IMPORTANT** ⭐ | Hard | 31.8 | ✅ |  | ✅ |
 | 30 | [Inverse Coin Change](https://leetcode.com/problems/inverse-coin-change) | Medium | 31.8 | [ ] |  |  |

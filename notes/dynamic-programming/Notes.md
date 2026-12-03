@@ -28,7 +28,7 @@ This topic is split into focused sections by recurrence shape:
 |---|-----------|-------|--------|---------------|
 | 1 | [Take / Not Take (0/1 Knapsack)](0-1-knapsack.md) | pick/skip once, capacity loop in **reverse** | 6/6 ✅ | 02-12-2026 |
 | 2 | [Infinite Supply (Unbounded Knapsack)](unbounded-knapsack.md) | items reusable, capacity loop **forward** | 4/4 ✅ | 02-12-2026 |
-| 3 | [Longest Increasing Subsequence](longest-increasing-subsequence.md) | `dp[i]` = best ending at `i` | 5/5 ✅ |  |
+| 3 | [Longest Increasing Subsequence](longest-increasing-subsequence.md) | `dp[i]` = best ending at `i` | 5/5 ✅ | 02-12-2026 |
 | 4 | [DP on Grids](dp-on-grids.md) | `dp[i][j]` from top + left | 8/8 ✅ |  |
 | 5 | [DP on Strings](dp-on-strings.md) | LCS / edit distance / palindromes | 10/10 ✅ |  |
 | 6 | [DP on Stocks](dp-on-stocks.md) | state machine: day × transactions × holding | 5/5 ✅ |  |

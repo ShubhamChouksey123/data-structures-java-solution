@@ -60,6 +60,8 @@ Three parallel documentation trees, each with its own authoring rules. **Read th
 - `docs/questions-list.md` — the master pattern-based study guide: a Table-of-Contents table (22 topics) plus per-topic problem checklists. **Date format is DD-MM-YYYY.**
 - `docs/company-specific/salesforce/company-wise-questions.md` — company-wise list (188 problems from the liquidslr company-wise repo), frequency-sorted, with its own solved-progress counter.
 
+- `docs/company-specific/<company>/` — per-company interview-prep folders (`atlassian`, `crowdstrike`, `enterpret`, `gitlab`, `google`, `salesforce`), each with a `README.md` plus ad-hoc files (cheatsheets, narration scripts, system-design question banks). Read `docs/company-specific/GUIDELINES.md` before adding one. Diagrams live in `docs/company-specific/diagrams/` as `.mmd` source plus rendered `.png`.
+
 ### `practice/` — Mock-interview log (repo root, **not** under `docs/`)
 - One `NN.java` per mock interview, each holding the question (as comments), the code written during the session, and the interviewer's feedback verbatim.
 - `practice/README.md` — the running log: a Sessions table (problem, pattern, verdict, and the three per-axis scores — Coding / Problem Solving / Communication), per-session summaries, consolidated tips, and a "How to Improve" section.
