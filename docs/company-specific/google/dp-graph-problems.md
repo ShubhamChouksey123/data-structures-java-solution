@@ -14,7 +14,7 @@ Track your overall progress: `44/110 problems completed` (40.0%)
 
 | Topic | Progress | Revised |
 |-------|----------|---------|
-| Dynamic Programming | `24/55` (43.6%) | `20/55` (36.4%) |
+| Dynamic Programming | `24/55` (43.6%) | `21/55` (38.2%) |
 | Graph | `20/55` (36.4%) | `20/55` (36.4%) |
 
 - 🔥 **Frequency** = how often the problem appeared in Google interviews (higher = higher priority)
@@ -46,7 +46,7 @@ Track your overall progress: `44/110 problems completed` (40.0%)
 | 15 | [Is Subsequence](https://leetcode.com/problems/is-subsequence) | Easy | 39.0 | ✅ |  | ✅ |
 | 16 | [Count Square Submatrices with All Ones](https://leetcode.com/problems/count-square-submatrices-with-all-ones) | Medium | 37.3 | ✅ |  | ✅ |
 | 17 | [Predict the Winner](https://leetcode.com/problems/predict-the-winner) | Medium | 36.3 | ✅ |  | ✅ |
-| 18 | [01 Matrix](https://leetcode.com/problems/01-matrix) | Medium | 36.3 | ✅ |  |  |
+| 18 | [01 Matrix](https://leetcode.com/problems/01-matrix) | Medium | 36.3 | ✅ |  | ✅ |
 | 19 | [Odd Even Jump](https://leetcode.com/problems/odd-even-jump) | Hard | 35.8 | [ ] |  |  |
 | 20 | [Number of Matching Subsequences](https://leetcode.com/problems/number-of-matching-subsequences) | Medium | 35.3 | ✅ |  |  |
 | 21 | [Race Car](https://leetcode.com/problems/race-car) | Hard | 35.3 | [ ] |  |  |
