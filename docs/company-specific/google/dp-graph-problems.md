@@ -14,7 +14,7 @@ Track your overall progress: `44/110 problems completed` (40.0%)
 
 | Topic | Progress | Revised |
 |-------|----------|---------|
-| Dynamic Programming | `24/55` (43.6%) | `13/55` (23.6%) |
+| Dynamic Programming | `24/55` (43.6%) | `20/55` (36.4%) |
 | Graph | `20/55` (36.4%) | `20/55` (36.4%) |
 
 - 🔥 **Frequency** = how often the problem appeared in Google interviews (higher = higher priority)
@@ -40,12 +40,12 @@ Track your overall progress: `44/110 problems completed` (40.0%)
 | 9 | [Maximal Rectangle](https://leetcode.com/problems/maximal-rectangle) | Hard | 51.1 | ✅ |  | ✅ |
 | 10 | [Unique Paths](https://leetcode.com/problems/unique-paths) | Medium | 49.3 | ✅ |  | ✅ |
 | 11 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number) | Easy | 47.0 | ✅ |  | ✅ |
-| 12 | [Sum of Subarray Minimums](https://leetcode.com/problems/sum-of-subarray-minimums) | Medium | 45.9 | ✅ |  |  |
-| 13 | [Word Break](https://leetcode.com/problems/word-break) | Medium | 44.6 | ✅ |  |  |
-| 14 | [Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses) ⭐ **IMPORTANT** ⭐ | Hard | 40.6 | ✅ |  |  |
-| 15 | [Is Subsequence](https://leetcode.com/problems/is-subsequence) | Easy | 39.0 | ✅ |  |  |
-| 16 | [Count Square Submatrices with All Ones](https://leetcode.com/problems/count-square-submatrices-with-all-ones) | Medium | 37.3 | ✅ |  |  |
-| 17 | [Predict the Winner](https://leetcode.com/problems/predict-the-winner) | Medium | 36.3 | ✅ |  |  |
+| 12 | [Sum of Subarray Minimums](https://leetcode.com/problems/sum-of-subarray-minimums) | Medium | 45.9 | ✅ |  | ✅ |
+| 13 | [Word Break](https://leetcode.com/problems/word-break) | Medium | 44.6 | ✅ |  | ✅ |
+| 14 | [Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses) ⭐ **IMPORTANT** ⭐ | Hard | 40.6 | ✅ |  | ✅ |
+| 15 | [Is Subsequence](https://leetcode.com/problems/is-subsequence) | Easy | 39.0 | ✅ |  | ✅ |
+| 16 | [Count Square Submatrices with All Ones](https://leetcode.com/problems/count-square-submatrices-with-all-ones) | Medium | 37.3 | ✅ |  | ✅ |
+| 17 | [Predict the Winner](https://leetcode.com/problems/predict-the-winner) | Medium | 36.3 | ✅ |  | ✅ |
 | 18 | [01 Matrix](https://leetcode.com/problems/01-matrix) | Medium | 36.3 | ✅ |  |  |
 | 19 | [Odd Even Jump](https://leetcode.com/problems/odd-even-jump) | Hard | 35.8 | [ ] |  |  |
 | 20 | [Number of Matching Subsequences](https://leetcode.com/problems/number-of-matching-subsequences) | Medium | 35.3 | ✅ |  |  |
@@ -65,7 +65,7 @@ Track your overall progress: `44/110 problems completed` (40.0%)
 | 34 | [Shortest Path Visiting All Nodes](https://leetcode.com/problems/shortest-path-visiting-all-nodes) | Hard | 29.7 | [ ] |  |  |
 | 35 | [Word Break II](https://leetcode.com/problems/word-break-ii) | Hard | 29.7 | [ ] |  |  |
 | 36 | [New 21 Game](https://leetcode.com/problems/new-21-game) | Medium | 29.7 | [ ] |  |  |
-| 37 | [Stone Game](https://leetcode.com/problems/stone-game) | Medium | 29.7 | [ ] |  |  |
+| 37 | [Stone Game](https://leetcode.com/problems/stone-game) | Medium | 29.7 | [ ] |  | ✅ |
 | 38 | [Number of Digit One](https://leetcode.com/problems/number-of-digit-one) | Hard | 28.9 | [ ] |  |  |
 | 39 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string) | Medium | 28.9 | [ ] |  |  |
 | 40 | [Longest Arithmetic Subsequence of Given Difference](https://leetcode.com/problems/longest-arithmetic-subsequence-of-given-difference) | Medium | 28.9 | [ ] |  |  |

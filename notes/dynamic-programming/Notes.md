@@ -17,12 +17,13 @@ This topic is split into focused sections by recurrence shape:
 5. **[DP on Strings](dp-on-strings.md)** - Two-string recurrences (LCS, edit distance, palindromes)
 6. **[DP on Stocks](dp-on-stocks.md)** - State-machine DP for buy/sell with constraints
 7. **[Partition DP (MCM)](partition-dp.md)** - Choose where to split a sequence optimally
+8. **[Game Theory (Minimax)](game-theory.md)** - Two optimal players taking turns; score as mover − opponent
 
 ---
 
 ## Sub-Topics & Revision Tracker
 
-> 42 problems across 7 sub-topics — too many for one day. Revise **one sub-topic per session**; log the date (DD-MM-YYYY) and revise the row with the **oldest / empty** date next.
+> 46 problems across 8 sub-topics — too many for one day. Revise **one sub-topic per session**; log the date (DD-MM-YYYY) and revise the row with the **oldest / empty** date next.
 
 | # | Sub-Topic | Focus | Solved | Last Revision |
 |---|-----------|-------|--------|---------------|
@@ -33,8 +34,9 @@ This topic is split into focused sections by recurrence shape:
 | 5 | [DP on Strings](dp-on-strings.md) | LCS / edit distance / palindromes | 10/10 ✅ |  |
 | 6 | [DP on Stocks](dp-on-stocks.md) | state machine: day × transactions × holding | 5/5 ✅ |  |
 | 7 | [Partition DP (MCM)](partition-dp.md) | try every split point `k` in `[i..j]` | 4/4 ✅ |  |
+| 8 | [Game Theory (Minimax)](game-theory.md) | minimax: `dp[i][j]` = mover − opponent; parity shortcuts | 4/4 ✅ | 03-12-2026 |
 
-**Total: 42/42 (100%) ✅** · append dates comma-separated after each revision.
+**Total: 46/46 (100%) ✅** · append dates comma-separated after each revision.
 
 ---
 
@@ -51,6 +53,7 @@ This topic is split into focused sections by recurrence shape:
 | **Compare/transform two strings** | DP on Strings | O(m × n) | [→](dp-on-strings.md) |
 | **Buy/sell with k transactions or cooldown** | DP on Stocks | O(n × k) | [→](dp-on-stocks.md) |
 | **Optimal partition of a sequence** | Partition DP | O(n³) | [→](partition-dp.md) |
+| **Two players, both optimal, who wins?** | Game Theory (minimax) | O(n²) or O(1) | [→](game-theory.md) |
 
 ### Keywords to Pattern Mapping
 
@@ -74,6 +77,9 @@ This topic is split into focused sections by recurrence shape:
 
 **"matrix chain multiplication", "burst balloons", "minimum cost to cut", "partition for max sum"**
 → [Partition DP](partition-dp.md)
+
+**"two players", "take turns", "both play optimally", "Alice and Bob", "predict the winner"**
+→ [Game Theory (Minimax)](game-theory.md)
 
 ---
 
@@ -218,6 +224,19 @@ State-machine DP — `dp[i][holding]` or `dp[i][k][holding]` tracks day, transac
 
 ---
 
+### 8. Game Theory (Minimax)
+**[→ Detailed Notes](game-theory.md)**
+
+Two players alternate and both play optimally. Score as a single **difference** (mover − opponent) so one player always maximizes it.
+
+**Variants**:
+- Interval minimax — `dp[i][j] = max(nums[i] - dp[i+1][j], nums[j] - dp[i][j-1])`; first player wins iff `dp[0][n-1] >= 0` (Predict the Winner)
+- Parity shortcuts — Nim (`n % 4 != 0`), Divisor Game (`n` even), Stone Game (first player always wins)
+
+**Complexity**: O(n²) time/space for interval games, O(1) for parity shortcuts
+
+---
+
 ## Decision Tree
 
 ```
@@ -239,8 +258,11 @@ Need to solve a DP problem?
 ├─ Buy/sell with constraints?
 │  └─ DP on Stocks (state machine over day × transactions × holding)
 │
-└─ Optimal way to split a sequence?
-   └─ Partition DP (try every split point k in [i..j])
+├─ Optimal way to split a sequence?
+│  └─ Partition DP (try every split point k in [i..j])
+│
+└─ Two players alternating, both optimal?
+   └─ Game Theory (minimax on score difference; check parity shortcut first)
 ```
 
 ---

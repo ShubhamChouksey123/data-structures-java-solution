@@ -93,8 +93,8 @@ public boolean canWinNim(int n) {
 
 ## Problems
 
-- [ ] [Nim Game](https://leetcode.com/problems/nim-game/) - Easy *(parity: `n % 4 != 0`)*
-- [ ] [Divisor Game](https://leetcode.com/problems/divisor-game/) - Easy *(parity: `n` even)*
+- [x] [Nim Game](https://leetcode.com/problems/nim-game/) - Easy *(parity: `n % 4 != 0`)*
+- [x] [Divisor Game](https://leetcode.com/problems/divisor-game/) - Easy *(parity: `n` even)*
 - [x] [Predict the Winner](https://leetcode.com/problems/predict-the-winner/) - Medium ⭐ **IMPORTANT** ⭐
 - [x] [Stone Game](https://leetcode.com/problems/stone-game/) - Medium *(same interval DP; first player always wins)*
 
