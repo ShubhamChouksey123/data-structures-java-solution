@@ -143,7 +143,7 @@ Track your overall progress: `28/188 problems completed`
 | 120 | [Design Twitter](https://leetcode.com/problems/design-twitter) | Medium | 36.1 | ✅ |
 | 121 | [Diameter of N-Ary Tree](https://leetcode.com/problems/diameter-of-n-ary-tree) | Medium | 36.1 | [ ] |
 | 122 | [Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit](https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) | Medium | 36.1 | [ ] |
-| 123 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string) | Medium | 36.1 | [ ] |
+| 123 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string) | Medium | 36.1 | ✅ |
 | 124 | [Course Schedule](https://leetcode.com/problems/course-schedule) | Medium | 36.1 | [ ] |
 | 125 | [Collect Coins in a Tree](https://leetcode.com/problems/collect-coins-in-a-tree) | Hard | 36.1 | [ ] |
 | 126 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses) | Medium | 36.1 | [ ] |

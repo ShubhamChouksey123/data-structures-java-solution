@@ -10,11 +10,11 @@
 
 ## 📊 Progress Tracking
 
-Track your overall progress: `44/110 problems completed` (40.0%)
+Track your overall progress: `49/110 problems completed` (44.5%)
 
 | Topic | Progress | Revised |
 |-------|----------|---------|
-| Dynamic Programming | `24/55` (43.6%) | `21/55` (38.2%) |
+| Dynamic Programming | `29/55` (52.7%) | `21/55` (38.2%) |
 | Graph | `20/55` (36.4%) | `20/55` (36.4%) |
 
 - 🔥 **Frequency** = how often the problem appeared in Google interviews (higher = higher priority)
@@ -60,16 +60,16 @@ Track your overall progress: `44/110 problems completed` (40.0%)
 | 29 | [Sum of Distances in Tree](https://leetcode.com/problems/sum-of-distances-in-tree) ⭐ **IMPORTANT** ⭐ | Hard | 31.8 | ✅ |  | ✅ |
 | 30 | [Inverse Coin Change](https://leetcode.com/problems/inverse-coin-change) | Medium | 31.8 | [ ] |  |  |
 | 31 | [Stone Game III](https://leetcode.com/problems/stone-game-iii) | Hard | 30.4 | [ ] |  |  |
-| 32 | [Decode Ways](https://leetcode.com/problems/decode-ways) | Medium | 30.4 | [ ] |  |  |
+| 32 | [Decode Ways](https://leetcode.com/problems/decode-ways) | Medium | 30.4 | ✅ |  |  |
 | 33 | [Android Unlock Patterns](https://leetcode.com/problems/android-unlock-patterns) | Medium | 29.7 | [ ] | 💎 |  |
 | 34 | [Shortest Path Visiting All Nodes](https://leetcode.com/problems/shortest-path-visiting-all-nodes) | Hard | 29.7 | [ ] |  |  |
 | 35 | [Word Break II](https://leetcode.com/problems/word-break-ii) | Hard | 29.7 | [ ] |  |  |
 | 36 | [New 21 Game](https://leetcode.com/problems/new-21-game) | Medium | 29.7 | [ ] |  |  |
-| 37 | [Stone Game](https://leetcode.com/problems/stone-game) | Medium | 29.7 | [ ] |  | ✅ |
+| 37 | [Stone Game](https://leetcode.com/problems/stone-game) | Medium | 29.7 | ✅ |  | ✅ |
 | 38 | [Number of Digit One](https://leetcode.com/problems/number-of-digit-one) | Hard | 28.9 | [ ] |  |  |
-| 39 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string) | Medium | 28.9 | [ ] |  |  |
-| 40 | [Longest Arithmetic Subsequence of Given Difference](https://leetcode.com/problems/longest-arithmetic-subsequence-of-given-difference) | Medium | 28.9 | [ ] |  |  |
-| 41 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element) | Medium | 28.9 | [ ] |  |  |
+| 39 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string) | Medium | 28.9 | ✅ |  |  |
+| 40 | [Longest Arithmetic Subsequence of Given Difference](https://leetcode.com/problems/longest-arithmetic-subsequence-of-given-difference) | Medium | 28.9 | ✅ |  |  |
+| 41 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element) | Medium | 28.9 | ✅ |  |  |
 | 42 | [House Robber III](https://leetcode.com/problems/house-robber-iii) | Medium | 28.1 | [ ] |  |  |
 | 43 | [Count Numbers with Unique Digits](https://leetcode.com/problems/count-numbers-with-unique-digits) | Medium | 28.1 | [ ] |  |  |
 | 44 | [Longest Arithmetic Subsequence](https://leetcode.com/problems/longest-arithmetic-subsequence) | Medium | 28.1 | [ ] |  |  |
@@ -77,7 +77,7 @@ Track your overall progress: `44/110 problems completed` (40.0%)
 | 46 | [Pascal's Triangle II](https://leetcode.com/problems/pascals-triangle-ii) | Easy | 28.1 | [ ] |  |  |
 | 47 | [Sum of Good Subsequences](https://leetcode.com/problems/sum-of-good-subsequences) | Hard | 28.1 | [ ] |  |  |
 | 48 | [Rotated Digits](https://leetcode.com/problems/rotated-digits) | Medium | 27.2 | [ ] |  |  |
-| 49 | [Longest Subarray of 1's After Deleting One Element](https://leetcode.com/problems/longest-subarray-of-1s-after-deleting-one-element) | Medium | 27.2 | [ ] |  |  |
+| 49 | [Longest Subarray of 1's After Deleting One Element](https://leetcode.com/problems/longest-subarray-of-1s-after-deleting-one-element) | Medium | 27.2 | ✅ |  |  |
 | 50 | [Painting a Grid With Three Different Colors](https://leetcode.com/problems/painting-a-grid-with-three-different-colors) | Hard | 27.2 | [ ] |  |  |
 | 51 | [Frog Jump](https://leetcode.com/problems/frog-jump) | Hard | 26.3 | [ ] |  |  |
 | 52 | [Optimal Account Balancing](https://leetcode.com/problems/optimal-account-balancing) | Hard | 26.3 | [ ] | 💎 |  |
