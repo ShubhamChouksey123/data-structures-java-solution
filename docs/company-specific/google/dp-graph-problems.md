@@ -4,17 +4,17 @@
 
 **📌 Source**: [liquidslr/leetcode-company-wise-problems → Google](https://github.com/liquidslr/leetcode-company-wise-problems/blob/main/Google/5.%20All.csv) (`5. All.csv`)
 
-**📅 Last Updated**: 16-10-2026
+**📅 Last Updated**: 12-12-2026
 
 ---
 
 ## 📊 Progress Tracking
 
-Track your overall progress: `49/110 problems completed` (44.5%)
+Track your overall progress: `54/110 problems completed` (49.1%)
 
 | Topic | Progress | Revised |
 |-------|----------|---------|
-| Dynamic Programming | `29/55` (52.7%) | `21/55` (38.2%) |
+| Dynamic Programming | `34/55` (61.8%) | `21/55` (38.2%) |
 | Graph | `20/55` (36.4%) | `20/55` (36.4%) |
 
 - 🔥 **Frequency** = how often the problem appeared in Google interviews (higher = higher priority)
@@ -70,13 +70,13 @@ Track your overall progress: `49/110 problems completed` (44.5%)
 | 39 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string) | Medium | 28.9 | ✅ |  |  |
 | 40 | [Longest Arithmetic Subsequence of Given Difference](https://leetcode.com/problems/longest-arithmetic-subsequence-of-given-difference) | Medium | 28.9 | ✅ |  |  |
 | 41 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element) | Medium | 28.9 | ✅ |  |  |
-| 42 | [House Robber III](https://leetcode.com/problems/house-robber-iii) | Medium | 28.1 | [ ] |  |  |
-| 43 | [Count Numbers with Unique Digits](https://leetcode.com/problems/count-numbers-with-unique-digits) | Medium | 28.1 | [ ] |  |  |
+| 42 | [House Robber III](https://leetcode.com/problems/house-robber-iii) | Medium | 28.1 | ✅ |  |  |
+| 43 | [Count Numbers with Unique Digits](https://leetcode.com/problems/count-numbers-with-unique-digits) | Medium | 28.1 | ✅ |  |  |
 | 44 | [Longest Arithmetic Subsequence](https://leetcode.com/problems/longest-arithmetic-subsequence) | Medium | 28.1 | [ ] |  |  |
-| 45 | [Interleaving String](https://leetcode.com/problems/interleaving-string) | Medium | 28.1 | [ ] |  |  |
+| 45 | [Interleaving String](https://leetcode.com/problems/interleaving-string) | Medium | 28.1 | ✅ |  |  |
 | 46 | [Pascal's Triangle II](https://leetcode.com/problems/pascals-triangle-ii) | Easy | 28.1 | [ ] |  |  |
 | 47 | [Sum of Good Subsequences](https://leetcode.com/problems/sum-of-good-subsequences) | Hard | 28.1 | [ ] |  |  |
-| 48 | [Rotated Digits](https://leetcode.com/problems/rotated-digits) | Medium | 27.2 | [ ] |  |  |
+| 48 | [Rotated Digits](https://leetcode.com/problems/rotated-digits) | Medium | 27.2 | ✅ |  |  |
 | 49 | [Longest Subarray of 1's After Deleting One Element](https://leetcode.com/problems/longest-subarray-of-1s-after-deleting-one-element) | Medium | 27.2 | ✅ |  |  |
 | 50 | [Painting a Grid With Three Different Colors](https://leetcode.com/problems/painting-a-grid-with-three-different-colors) | Hard | 27.2 | [ ] |  |  |
 | 51 | [Frog Jump](https://leetcode.com/problems/frog-jump) | Hard | 26.3 | [ ] |  |  |

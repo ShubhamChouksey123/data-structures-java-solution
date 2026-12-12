@@ -39,6 +39,9 @@ To run a "single test", edit the relevant `MainClass.java` to call only the asse
   - `MainClass.java` — entry point with embedded assertion-based test cases
   - `Solution.java` — the solution methods (often several per file)
   - Supporting types as needed (`TreeNode`, `ListNode`, `Node`)
+- Two sibling trees live outside `algorithms/` under `src/main/java/dev/shubham/`:
+  - `problems/<company>/` (`atlassian`, `lyric`, `salesforce`) — company-specific interview problems (e.g. `RobotFactory`, `DeliveryCart`, `CycleDetection`), standalone classes with no `MainClass` convention. Mirrors the `docs/company-specific/` folders.
+  - `practice/Solution.java` — scratch file for the current mock/practice session (untracked). Spotless still checks it, so run `mvn spotless:apply` before `mvn compile` if you've pasted code in.
 - Because each package is isolated, adding a new problem means working within (or adding) a single topic package; there is no shared framework to wire into.
 
 ## Documentation System
